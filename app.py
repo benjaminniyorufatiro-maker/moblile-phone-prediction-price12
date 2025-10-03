@@ -7,6 +7,7 @@ Created on Sat Sep 27 20:39:59 2025
 
 import pickle
 import pandas as pd
+import numpy as np
 import streamlit as st
 
 # Load the trained model
